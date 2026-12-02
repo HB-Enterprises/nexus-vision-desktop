@@ -1,0 +1,15 @@
+{
+  "product": "nexus-vision-desktop",
+  "releases": [
+    {
+      "version": "1.0.4",
+      "platform": "windows-x64",
+      "file": "NexusVisionAI-Setup-x64.exe",
+      "sha256": "8abc0137a53e10a2315c5149baa0cbc059c6eb6058e4df240339ac0bf608c30e",
+      "size": 57789829,
+      "minServer": "1.0.0",
+      "notes": "First release: live view up to 6x6 with hardware video decoding, alerts with sound and AI boxes, playback and clip download, secure sign-in with certificate trust, encrypted relay video and automatic updates.",
+      "url": "https://github.com/HB-Enterprises/nexus-vision-desktop/releases/download/v1.0.4/NexusVisionAI-Setup-x64.exe"
+    }
+  ]
+}
