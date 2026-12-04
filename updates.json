@@ -1,25 +1,35 @@
 {
-  "product": "nexus-vision-desktop",
-  "releases": [
-    {
-      "version": "1.1.0",
-      "platform": "windows-x64",
-      "file": "NexusVisionAI-Setup-x64.exe",
-      "sha256": "57ee2f3a968ce27ef63405f90226f34772e9169d836be32fd08c9dca5877aeb5",
-      "size": 57870862,
-      "minServer": "1.0.0",
-      "notes": "Camera finder: search and filter hundreds of cameras by name, location, NVR and status, and drag a camera onto a tile. Synced playback of up to four cameras (1x1 or 2x2). Investigate: send clips and pictures from playback to investigators (servers 1.5.0 and newer).",
-      "url": "https://github.com/HB-Enterprises/nexus-vision-desktop/releases/download/v1.1.0/NexusVisionAI-Setup-x64.exe"
-    },
-    {
-      "version": "1.0.4",
-      "platform": "windows-x64",
-      "file": "NexusVisionAI-Setup-x64.exe",
-      "sha256": "8abc0137a53e10a2315c5149baa0cbc059c6eb6058e4df240339ac0bf608c30e",
-      "size": 57789829,
-      "minServer": "1.0.0",
-      "notes": "First release: live view up to 6x6 with hardware video decoding, alerts with sound and AI boxes, playback and clip download, secure sign-in with certificate trust, encrypted relay video and automatic updates.",
-      "url": "https://github.com/HB-Enterprises/nexus-vision-desktop/releases/download/v1.0.4/NexusVisionAI-Setup-x64.exe"
-    }
-  ]
+    "product":  "nexus-vision-desktop",
+    "releases":  [
+                     {
+                         "version":  "1.2.0",
+                         "platform":  "windows-x64",
+                         "file":  "NexusVisionAI-Setup-x64.exe",
+                         "sha256":  "a30380e9cc6b2e2461d6130f8d41cba29853c792bf3892a345bf39b1187f0da1",
+                         "size":  57958192,
+                         "minServer":  "1.0.0",
+                         "notes":  "New menu bar, page tabs and status bar (connection, server, licence) with keyboard shortcuts. My clips and incidents: search, pages, download and show in folder. Playback clip bar: mark once, then save to this PC or send to investigators.",
+                         "url":  "https://github.com/HB-Enterprises/nexus-vision-desktop/releases/download/v1.2.0/NexusVisionAI-Setup-x64.exe"
+                     },
+                     {
+                         "version":  "1.1.0",
+                         "platform":  "windows-x64",
+                         "file":  "NexusVisionAI-Setup-x64.exe",
+                         "sha256":  "57ee2f3a968ce27ef63405f90226f34772e9169d836be32fd08c9dca5877aeb5",
+                         "size":  57870862,
+                         "minServer":  "1.0.0",
+                         "notes":  "Camera finder: search and filter hundreds of cameras by name, location, NVR and status, and drag a camera onto a tile. Synced playback of up to four cameras (1x1 or 2x2). Investigate: send clips and pictures from playback to investigators (servers 1.5.0 and newer).",
+                         "url":  "https://github.com/HB-Enterprises/nexus-vision-desktop/releases/download/v1.1.0/NexusVisionAI-Setup-x64.exe"
+                     },
+                     {
+                         "version":  "1.0.4",
+                         "platform":  "windows-x64",
+                         "file":  "NexusVisionAI-Setup-x64.exe",
+                         "sha256":  "8abc0137a53e10a2315c5149baa0cbc059c6eb6058e4df240339ac0bf608c30e",
+                         "size":  57789829,
+                         "minServer":  "1.0.0",
+                         "notes":  "First release: live view up to 6x6 with hardware video decoding, alerts with sound and AI boxes, playback and clip download, secure sign-in with certificate trust, encrypted relay video and automatic updates.",
+                         "url":  "https://github.com/HB-Enterprises/nexus-vision-desktop/releases/download/v1.0.4/NexusVisionAI-Setup-x64.exe"
+                     }
+                 ]
 }
